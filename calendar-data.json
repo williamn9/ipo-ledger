@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-11-29",
-  "window_end": "2026-12-29",
-  "fetched_at": "2026-11-29T04:45:54",
-  "count": 3,
+  "as_of": "2026-11-30",
+  "window_end": "2026-12-30",
+  "fetched_at": "2026-11-30T05:20:00",
+  "count": 4,
   "items": [
     {
       "name": "微億智造",
       "code": "03275",
-      "badge": "2日後截止招股",
+      "badge": "明天截止招股",
       "industry": "先進硬件及軟件",
       "offer_price": "12.07-15.69",
       "lot_size": "100",
@@ -18,23 +18,23 @@
       "status": "正在招股",
       "deadline_iso": "2026-12-01",
       "listing_date_iso": "2026-12-04",
-      "oversub_primary": "173.2 倍",
-      "oversub_multiple": 173.24800000000002,
+      "oversub_primary": "232.1 倍",
+      "oversub_multiple": 232.112,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 173.24800000000002,
-          "display": "173.2 倍",
+          "multiple": 232.112,
+          "display": "232.1 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "微億智造 估計超購 173.2 倍",
-          "observed_at": "2026-11-29T04:05:10.734Z"
+          "headline": "微億智造 估計超購 232.1 倍",
+          "observed_at": "2026-11-30T04:05:11.421Z"
         }
       ]
     },
     {
       "name": "袁記食品",
       "code": "03364",
-      "badge": "3日後截止招股",
+      "badge": "2日後截止招股",
       "industry": "包裝食品",
       "offer_price": "23-28",
       "lot_size": "100",
@@ -45,23 +45,23 @@
       "status": "正在招股",
       "deadline_iso": "2026-12-02",
       "listing_date_iso": "2026-12-07",
-      "oversub_primary": "2.9 倍",
-      "oversub_multiple": 2.9120000000000004,
+      "oversub_primary": "4.0 倍",
+      "oversub_multiple": 3.9520000000000004,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 2.9120000000000004,
-          "display": "2.9 倍",
+          "multiple": 3.9520000000000004,
+          "display": "4.0 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "袁記食品 估計超購 2.9 倍",
-          "observed_at": "2026-11-29T04:05:10.734Z"
+          "headline": "袁記食品 估計超購 4.0 倍",
+          "observed_at": "2026-11-30T04:05:11.421Z"
         }
       ]
     },
     {
       "name": "貝斯特材",
       "code": "03707",
-      "badge": "3日後截止招股",
+      "badge": "2日後截止招股",
       "industry": "電子元件",
       "offer_price": "6-7",
       "lot_size": "500",
@@ -72,16 +72,43 @@
       "status": "正在招股",
       "deadline_iso": "2026-12-02",
       "listing_date_iso": "2026-12-07",
-      "oversub_primary": "10.0 倍",
-      "oversub_multiple": 10.032,
+      "oversub_primary": "17.2 倍",
+      "oversub_multiple": 17.2,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 10.032,
-          "display": "10.0 倍",
+          "multiple": 17.2,
+          "display": "17.2 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "貝斯特材 估計超購 10.0 倍",
-          "observed_at": "2026-11-29T04:05:10.734Z"
+          "headline": "貝斯特材 估計超購 17.2 倍",
+          "observed_at": "2026-11-30T04:05:11.421Z"
+        }
+      ]
+    },
+    {
+      "name": "酷芯",
+      "code": "00977",
+      "badge": "3日後截止招股",
+      "industry": "先進硬件及軟件",
+      "offer_price": "125-131.2",
+      "lot_size": "50",
+      "entry_fee": "6,626.16",
+      "deadline": "2026/12/03",
+      "listing_date": "2026/12/08",
+      "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=00977#info",
+      "status": "正在招股",
+      "deadline_iso": "2026-12-03",
+      "listing_date_iso": "2026-12-08",
+      "oversub_primary": "1.2 倍",
+      "oversub_multiple": 1.2000000000000002,
+      "oversub_note": "市場估算（華盛孖展×校準）",
+      "news": [
+        {
+          "multiple": 1.2000000000000002,
+          "display": "1.2 倍",
+          "note": "市場估算（華盛孖展×校準）",
+          "headline": "酷芯 估計超購 1.2 倍",
+          "observed_at": "2026-11-30T04:05:11.421Z"
         }
       ]
     }
