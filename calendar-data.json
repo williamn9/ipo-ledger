@@ -1,87 +1,33 @@
 {
-  "as_of": "2026-12-02",
-  "window_end": "2027-01-01",
-  "fetched_at": "2026-12-02T19:21:10",
-  "count": 3,
+  "as_of": "2026-12-03",
+  "window_end": "2027-01-02",
+  "fetched_at": "2026-12-03T22:58:05",
+  "count": 1,
   "items": [
-    {
-      "name": "袁記食品",
-      "code": "03364",
-      "badge": "",
-      "industry": "包裝食品",
-      "offer_price": "23-28",
-      "lot_size": "100",
-      "entry_fee": "2,828.24",
-      "deadline": "2026/12/02",
-      "listing_date": "2026/12/07",
-      "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=03364&s=3&o=1&s3=1&o3=1#info",
-      "status": "即將上市",
-      "deadline_iso": "2026-12-02",
-      "listing_date_iso": "2026-12-07",
-      "oversub_primary": "25.5 倍",
-      "oversub_multiple": 25.536,
-      "oversub_note": "市場估算（華盛孖展×校準）",
-      "news": [
-        {
-          "multiple": 25.536,
-          "display": "25.5 倍",
-          "note": "市場估算（華盛孖展×校準）",
-          "headline": "袁記食品 估計超購 25.5 倍",
-          "observed_at": "2026-12-02T18:05:10.631Z"
-        }
-      ]
-    },
-    {
-      "name": "貝斯特材",
-      "code": "03707",
-      "badge": "",
-      "industry": "電子元件",
-      "offer_price": "6-7",
-      "lot_size": "500",
-      "entry_fee": "3,535.30",
-      "deadline": "2026/12/02",
-      "listing_date": "2026/12/07",
-      "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=03707&s=3&o=1&s3=1&o3=1#info",
-      "status": "即將上市",
-      "deadline_iso": "2026-12-02",
-      "listing_date_iso": "2026-12-07",
-      "oversub_primary": "2231.4 倍",
-      "oversub_multiple": 2231.4080000000004,
-      "oversub_note": "市場估算（華盛孖展×校準）",
-      "news": [
-        {
-          "multiple": 2231.4080000000004,
-          "display": "2231.4 倍",
-          "note": "市場估算（華盛孖展×校準）",
-          "headline": "貝斯特材 估計超購 2231.4 倍",
-          "observed_at": "2026-12-02T18:05:10.631Z"
-        }
-      ]
-    },
     {
       "name": "酷芯",
       "code": "00977",
-      "badge": "今日截止招股",
+      "badge": "",
       "industry": "先進硬件及軟件",
       "offer_price": "125-131.2",
       "lot_size": "50",
       "entry_fee": "6,626.16",
       "deadline": "2026/12/03",
       "listing_date": "2026/12/08",
-      "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=00977#info",
-      "status": "正在招股",
+      "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=00977&s=3&o=1&s3=1&o3=1#info",
+      "status": "即將上市",
       "deadline_iso": "2026-12-03",
       "listing_date_iso": "2026-12-08",
-      "oversub_primary": "1395.8 倍",
-      "oversub_multiple": 1395.7920000000001,
+      "oversub_primary": "4944.6 倍",
+      "oversub_multiple": 4944.592000000001,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 1395.7920000000001,
-          "display": "1395.8 倍",
+          "multiple": 4944.592000000001,
+          "display": "4944.6 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "酷芯 估計超購 1395.8 倍",
-          "observed_at": "2026-12-02T18:05:10.631Z"
+          "headline": "酷芯 估計超購 4944.6 倍",
+          "observed_at": "2026-12-03T22:05:09.937Z"
         }
       ]
     }
