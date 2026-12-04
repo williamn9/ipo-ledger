@@ -1,37 +1,9 @@
 {
-  "as_of": "2026-12-03",
-  "window_end": "2027-01-02",
-  "fetched_at": "2026-12-03T22:58:05",
-  "count": 1,
-  "items": [
-    {
-      "name": "酷芯",
-      "code": "00977",
-      "badge": "",
-      "industry": "先進硬件及軟件",
-      "offer_price": "125-131.2",
-      "lot_size": "50",
-      "entry_fee": "6,626.16",
-      "deadline": "2026/12/03",
-      "listing_date": "2026/12/08",
-      "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=00977&s=3&o=1&s3=1&o3=1#info",
-      "status": "即將上市",
-      "deadline_iso": "2026-12-03",
-      "listing_date_iso": "2026-12-08",
-      "oversub_primary": "4944.6 倍",
-      "oversub_multiple": 4944.592000000001,
-      "oversub_note": "市場估算（華盛孖展×校準）",
-      "news": [
-        {
-          "multiple": 4944.592000000001,
-          "display": "4944.6 倍",
-          "note": "市場估算（華盛孖展×校準）",
-          "headline": "酷芯 估計超購 4944.6 倍",
-          "observed_at": "2026-12-03T22:05:09.937Z"
-        }
-      ]
-    }
-  ],
+  "as_of": "2026-12-04",
+  "window_end": "2027-01-03",
+  "fetched_at": "2026-12-04T12:11:51",
+  "count": 0,
+  "items": [],
   "sources": [
     "AAStocks 正在招股／即將上市",
     "HKET 新股新聞（超購報道）",
