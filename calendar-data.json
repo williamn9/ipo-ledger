@@ -1,40 +1,13 @@
 {
-  "as_of": "2026-12-11",
-  "window_end": "2027-01-10",
-  "fetched_at": "2026-12-11T12:56:47",
-  "count": 2,
+  "as_of": "2026-12-12",
+  "window_end": "2027-01-11",
+  "fetched_at": "2026-12-12T13:04:06",
+  "count": 1,
   "items": [
-    {
-      "name": "保濟元和ＴＣＭ",
-      "code": "07682",
-      "badge": "今日截止招股",
-      "industry": "製藥",
-      "offer_price": "1.29-1.55",
-      "lot_size": "1,000",
-      "entry_fee": "1,565.63",
-      "deadline": "2026/12/11",
-      "listing_date": "2026/12/16",
-      "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=07682#info",
-      "status": "正在招股",
-      "deadline_iso": "2026-12-11",
-      "listing_date_iso": "2026-12-16",
-      "oversub_primary": "3638.6 倍",
-      "oversub_multiple": 3638.624,
-      "oversub_note": "市場估算（華盛孖展×校準）",
-      "news": [
-        {
-          "multiple": 3638.624,
-          "display": "3638.6 倍",
-          "note": "市場估算（華盛孖展×校準）",
-          "headline": "保濟元和ＴＣＭ 估計超購 3638.6 倍",
-          "observed_at": "2026-12-11T12:05:12.189Z"
-        }
-      ]
-    },
     {
       "name": "晶存科技",
       "code": "06800",
-      "badge": "4日後截止招股",
+      "badge": "3日後截止招股",
       "industry": "半導體產品及設備",
       "offer_price": "216-230",
       "lot_size": "50",
@@ -45,16 +18,16 @@
       "status": "正在招股",
       "deadline_iso": "2026-12-15",
       "listing_date_iso": "2026-12-18",
-      "oversub_primary": "17.1 倍",
-      "oversub_multiple": 17.088,
+      "oversub_primary": "19.6 倍",
+      "oversub_multiple": 19.552000000000003,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 17.088,
-          "display": "17.1 倍",
+          "multiple": 19.552000000000003,
+          "display": "19.6 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "晶存科技 估計超購 17.1 倍",
-          "observed_at": "2026-12-11T12:05:12.189Z"
+          "headline": "晶存科技 估計超購 19.6 倍",
+          "observed_at": "2026-12-12T12:05:11.366Z"
         }
       ]
     }
