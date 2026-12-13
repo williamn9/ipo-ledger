@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-12",
-  "window_end": "2027-01-11",
-  "fetched_at": "2026-12-12T13:04:06",
+  "as_of": "2026-12-13",
+  "window_end": "2027-01-12",
+  "fetched_at": "2026-12-13T10:56:22",
   "count": 1,
   "items": [
     {
       "name": "晶存科技",
       "code": "06800",
-      "badge": "3日後截止招股",
+      "badge": "2日後截止招股",
       "industry": "半導體產品及設備",
       "offer_price": "216-230",
       "lot_size": "50",
@@ -18,16 +18,16 @@
       "status": "正在招股",
       "deadline_iso": "2026-12-15",
       "listing_date_iso": "2026-12-18",
-      "oversub_primary": "19.6 倍",
-      "oversub_multiple": 19.552000000000003,
+      "oversub_primary": "21.6 倍",
+      "oversub_multiple": 21.632,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 19.552000000000003,
-          "display": "19.6 倍",
+          "multiple": 21.632,
+          "display": "21.6 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "晶存科技 估計超購 19.6 倍",
-          "observed_at": "2026-12-12T12:05:11.366Z"
+          "headline": "晶存科技 估計超購 21.6 倍",
+          "observed_at": "2026-12-13T10:05:11.589Z"
         }
       ]
     }
