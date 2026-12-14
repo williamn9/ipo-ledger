@@ -1,15 +1,15 @@
 {
   "source": "https://www.aastocks.com/tc/stocks/market/ipo/mainpage.aspx",
-  "fetched_at": "2026-12-13T10:56:18",
-  "count": 3,
+  "fetched_at": "2026-12-14T11:42:38",
+  "count": 2,
   "offering_count": 1,
-  "pending_count": 2,
+  "pending_count": 1,
   "items": [
     {
       "status": "正在招股",
       "name": "晶存科技",
       "code": "06800",
-      "badge": "2日後截止招股",
+      "badge": "明天截止招股",
       "industry": "半導體產品及設備",
       "offer_price": "216-230",
       "lot_size": "50",
@@ -26,7 +26,7 @@
       "status": "已截止・待上市",
       "name": "保濟元和ＴＣＭ",
       "code": "07682",
-      "badge": "3日後上市",
+      "badge": "2日後上市",
       "industry": "製藥",
       "offer_price": "定價於12/14",
       "lot_size": "1,000",
@@ -38,23 +38,6 @@
       "allotment": "N/A",
       "one_lot": "N/A",
       "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=07682#info"
-    },
-    {
-      "status": "已截止・待上市",
-      "name": "坦博爾",
-      "code": "02437",
-      "badge": "2日後上市",
-      "industry": "服裝與服飾",
-      "offer_price": "定價於12/11",
-      "lot_size": "500",
-      "entry_fee": "5,555.47",
-      "deadline": "2026/12/10",
-      "listing_date": "2026/12/15",
-      "grey_date": "2026/12/14",
-      "oversub": "N/A",
-      "allotment": "N/A",
-      "one_lot": "N/A",
-      "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=02437#info"
     }
   ],
   "note": "超額倍數通常喺公開發售截止後／配發結果公布先有數字；招股進行中多數顯示「尚未公布」。"
