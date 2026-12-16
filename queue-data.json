@@ -1,26 +1,26 @@
 {
   "source": "https://www.aastocks.com/tc/stocks/market/ipo/mainpage.aspx",
-  "fetched_at": "2026-12-15T17:44:58",
+  "fetched_at": "2026-12-16T10:39:44",
   "count": 1,
   "offering_count": 0,
   "pending_count": 1,
   "items": [
     {
-      "status": "即將上市",
+      "status": "已截止・待上市",
       "name": "晶存科技",
       "code": "06800",
-      "badge": "",
+      "badge": "2日後上市",
       "industry": "半導體產品及設備",
-      "offer_price": "216-230",
+      "offer_price": "定價於12/16",
       "lot_size": "50",
       "entry_fee": "11,615.98",
       "deadline": "2026/12/15",
       "listing_date": "2026/12/18",
       "grey_date": "2026/12/17",
-      "oversub": "尚未公布",
-      "allotment": "—",
-      "one_lot": "—",
-      "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=06800&s=3&o=1&s3=1&o3=1#info"
+      "oversub": "N/A",
+      "allotment": "N/A",
+      "one_lot": "N/A",
+      "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=06800#info"
     }
   ],
   "note": "超額倍數通常喺公開發售截止後／配發結果公布先有數字；招股進行中多數顯示「尚未公布」。"
