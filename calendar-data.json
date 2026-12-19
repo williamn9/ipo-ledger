@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-18",
-  "window_end": "2027-01-17",
-  "fetched_at": "2026-12-18T03:20:48",
+  "as_of": "2026-12-19",
+  "window_end": "2027-01-18",
+  "fetched_at": "2026-12-19T03:14:40",
   "count": 2,
   "items": [
     {
       "name": "昆侖新材",
       "code": "03917",
-      "badge": "5日後截止招股",
+      "badge": "4日後截止招股",
       "industry": "電池產品",
       "offer_price": "9.03",
       "lot_size": "500",
@@ -18,23 +18,23 @@
       "status": "正在招股",
       "deadline_iso": "2026-12-23",
       "listing_date_iso": "2026-12-29",
-      "oversub_primary": "0.4 倍",
-      "oversub_multiple": 0.35200000000000004,
+      "oversub_primary": "27.2 倍",
+      "oversub_multiple": 27.168000000000003,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 0.35200000000000004,
-          "display": "0.4 倍",
+          "multiple": 27.168000000000003,
+          "display": "27.2 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "昆侖新材 估計超購 0.4 倍",
-          "observed_at": "2026-12-18T03:05:11.436Z"
+          "headline": "昆侖新材 估計超購 27.2 倍",
+          "observed_at": "2026-12-19T02:05:09.768Z"
         }
       ]
     },
     {
       "name": "瑤芯微",
       "code": "09875",
-      "badge": "5日後截止招股",
+      "badge": "4日後截止招股",
       "industry": "半導體產品及設備",
       "offer_price": "25-32",
       "lot_size": "100",
@@ -45,16 +45,16 @@
       "status": "正在招股",
       "deadline_iso": "2026-12-23",
       "listing_date_iso": "2026-12-29",
-      "oversub_primary": "1.7 倍",
-      "oversub_multiple": 1.7440000000000002,
+      "oversub_primary": "105.9 倍",
+      "oversub_multiple": 105.856,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 1.7440000000000002,
-          "display": "1.7 倍",
+          "multiple": 105.856,
+          "display": "105.9 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "瑤芯微 估計超購 1.7 倍",
-          "observed_at": "2026-12-18T03:05:11.436Z"
+          "headline": "瑤芯微 估計超購 105.9 倍",
+          "observed_at": "2026-12-19T02:05:09.768Z"
         }
       ]
     }
