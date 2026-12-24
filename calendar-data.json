@@ -1,67 +1,13 @@
 {
-  "as_of": "2026-12-23",
-  "window_end": "2027-01-22",
-  "fetched_at": "2026-12-23T04:09:34",
-  "count": 6,
+  "as_of": "2026-12-24",
+  "window_end": "2027-01-23",
+  "fetched_at": "2026-12-24T04:15:38",
+  "count": 4,
   "items": [
-    {
-      "name": "昆侖新材",
-      "code": "03917",
-      "badge": "今日截止招股",
-      "industry": "電池產品",
-      "offer_price": "9.03",
-      "lot_size": "500",
-      "entry_fee": "4,560.54",
-      "deadline": "2026/12/23",
-      "listing_date": "2026/12/29",
-      "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=03917#info",
-      "status": "正在招股",
-      "deadline_iso": "2026-12-23",
-      "listing_date_iso": "2026-12-29",
-      "oversub_primary": "384.3 倍",
-      "oversub_multiple": 384.336,
-      "oversub_note": "市場估算（華盛孖展×校準）",
-      "news": [
-        {
-          "multiple": 384.336,
-          "display": "384.3 倍",
-          "note": "市場估算（華盛孖展×校準）",
-          "headline": "昆侖新材 估計超購 384.3 倍",
-          "observed_at": "2026-12-23T00:05:11.480Z"
-        }
-      ]
-    },
-    {
-      "name": "瑤芯微",
-      "code": "09875",
-      "badge": "今日截止招股",
-      "industry": "半導體產品及設備",
-      "offer_price": "25-32",
-      "lot_size": "100",
-      "entry_fee": "3,232.27",
-      "deadline": "2026/12/23",
-      "listing_date": "2026/12/29",
-      "info_url": "https://www.aastocks.com/tc/stocks/market/ipo/upcomingipo/company-summary?symbol=09875#info",
-      "status": "正在招股",
-      "deadline_iso": "2026-12-23",
-      "listing_date_iso": "2026-12-29",
-      "oversub_primary": "1250.0 倍",
-      "oversub_multiple": 1249.9520000000002,
-      "oversub_note": "市場估算（華盛孖展×校準）",
-      "news": [
-        {
-          "multiple": 1249.9520000000002,
-          "display": "1250.0 倍",
-          "note": "市場估算（華盛孖展×校準）",
-          "headline": "瑤芯微 估計超購 1250.0 倍",
-          "observed_at": "2026-12-23T00:05:11.480Z"
-        }
-      ]
-    },
     {
       "name": "精實測控",
       "code": "03257",
-      "badge": "明天截止招股",
+      "badge": "今日截止招股",
       "industry": "電子設備與儀器",
       "offer_price": "26.31-36.83",
       "lot_size": "100",
@@ -72,23 +18,23 @@
       "status": "正在招股",
       "deadline_iso": "2026-12-24",
       "listing_date_iso": "2026-12-30",
-      "oversub_primary": "7.7 倍",
-      "oversub_multiple": 7.664000000000001,
+      "oversub_primary": "150.8 倍",
+      "oversub_multiple": 150.832,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 7.664000000000001,
-          "display": "7.7 倍",
+          "multiple": 150.832,
+          "display": "150.8 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "精實測控 估計超購 7.7 倍",
-          "observed_at": "2026-12-23T00:05:11.480Z"
+          "headline": "精實測控 估計超購 150.8 倍",
+          "observed_at": "2026-12-24T04:05:11.262Z"
         }
       ]
     },
     {
       "name": "優艾智合機器人",
       "code": "03671",
-      "badge": "明天截止招股",
+      "badge": "今日截止招股",
       "industry": "先進硬件及軟件",
       "offer_price": "16.2",
       "lot_size": "200",
@@ -99,23 +45,23 @@
       "status": "正在招股",
       "deadline_iso": "2026-12-24",
       "listing_date_iso": "2026-12-30",
-      "oversub_primary": "45.7 倍",
-      "oversub_multiple": 45.744,
+      "oversub_primary": "593.8 倍",
+      "oversub_multiple": 593.824,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 45.744,
-          "display": "45.7 倍",
+          "multiple": 593.824,
+          "display": "593.8 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "優艾智合機器人 估計超購 45.7 倍",
-          "observed_at": "2026-12-23T00:05:11.480Z"
+          "headline": "優艾智合機器人 估計超購 593.8 倍",
+          "observed_at": "2026-12-24T04:05:11.262Z"
         }
       ]
     },
     {
       "name": "曦華科技",
       "code": "06155",
-      "badge": "明天截止招股",
+      "badge": "今日截止招股",
       "industry": "電子元件",
       "offer_price": "38.88",
       "lot_size": "100",
@@ -126,23 +72,23 @@
       "status": "正在招股",
       "deadline_iso": "2026-12-24",
       "listing_date_iso": "2026-12-30",
-      "oversub_primary": "493.1 倍",
-      "oversub_multiple": 493.05600000000004,
+      "oversub_primary": "6599.7 倍",
+      "oversub_multiple": 6599.728,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 493.05600000000004,
-          "display": "493.1 倍",
+          "multiple": 6599.728,
+          "display": "6599.7 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "曦華科技 估計超購 493.1 倍",
-          "observed_at": "2026-12-23T00:05:11.480Z"
+          "headline": "曦華科技 估計超購 6599.7 倍",
+          "observed_at": "2026-12-24T04:05:11.262Z"
         }
       ]
     },
     {
       "name": "芯天下",
       "code": "06678",
-      "badge": "明天截止招股",
+      "badge": "今日截止招股",
       "industry": "半導體產品及設備",
       "offer_price": "34.4-51.4",
       "lot_size": "100",
@@ -153,16 +99,16 @@
       "status": "正在招股",
       "deadline_iso": "2026-12-24",
       "listing_date_iso": "2026-12-30",
-      "oversub_primary": "20.6 倍",
-      "oversub_multiple": 20.560000000000002,
+      "oversub_primary": "128.7 倍",
+      "oversub_multiple": 128.736,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 20.560000000000002,
-          "display": "20.6 倍",
+          "multiple": 128.736,
+          "display": "128.7 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "芯天下 估計超購 20.6 倍",
-          "observed_at": "2026-12-23T00:05:11.480Z"
+          "headline": "芯天下 估計超購 128.7 倍",
+          "observed_at": "2026-12-24T04:05:11.262Z"
         }
       ]
     }
