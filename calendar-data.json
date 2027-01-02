@@ -1,13 +1,13 @@
 {
-  "as_of": "2027-01-01",
-  "window_end": "2027-01-31",
-  "fetched_at": "2027-01-01T04:45:23",
+  "as_of": "2027-01-02",
+  "window_end": "2027-02-01",
+  "fetched_at": "2027-01-02T04:12:44",
   "count": 2,
   "items": [
     {
       "name": "哥瑞利",
       "code": "02887",
-      "badge": "5日後截止招股",
+      "badge": "4日後截止招股",
       "industry": "半導體產品及設備",
       "offer_price": "66.13-77.63",
       "lot_size": "50",
@@ -18,23 +18,23 @@
       "status": "正在招股",
       "deadline_iso": "2027-01-06",
       "listing_date_iso": "2027-01-11",
-      "oversub_primary": "35.7 倍",
-      "oversub_multiple": 35.728,
+      "oversub_primary": "39.1 倍",
+      "oversub_multiple": 39.136,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 35.728,
-          "display": "35.7 倍",
+          "multiple": 39.136,
+          "display": "39.1 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "哥瑞利 估計超購 35.7 倍",
-          "observed_at": "2027-01-01T04:05:10.143Z"
+          "headline": "哥瑞利 估計超購 39.1 倍",
+          "observed_at": "2027-01-02T04:05:11.000Z"
         }
       ]
     },
     {
       "name": "豪特科技",
       "code": "03921",
-      "badge": "6日後截止招股",
+      "badge": "5日後截止招股",
       "industry": "新能源及節能環保",
       "offer_price": "20.24-25.46",
       "lot_size": "100",
@@ -45,16 +45,16 @@
       "status": "正在招股",
       "deadline_iso": "2027-01-07",
       "listing_date_iso": "2027-01-12",
-      "oversub_primary": "81.0 倍",
-      "oversub_multiple": 81.024,
+      "oversub_primary": "85.2 倍",
+      "oversub_multiple": 85.21600000000001,
       "oversub_note": "市場估算（華盛孖展×校準）",
       "news": [
         {
-          "multiple": 81.024,
-          "display": "81.0 倍",
+          "multiple": 85.21600000000001,
+          "display": "85.2 倍",
           "note": "市場估算（華盛孖展×校準）",
-          "headline": "豪特科技 估計超購 81.0 倍",
-          "observed_at": "2027-01-01T04:05:10.143Z"
+          "headline": "豪特科技 估計超購 85.2 倍",
+          "observed_at": "2027-01-02T04:05:11.000Z"
         }
       ]
     }
